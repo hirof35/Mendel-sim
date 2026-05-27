@@ -1,0 +1,8 @@
+[package]
+name = "Mendel-sim"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.26.2" # バージョンは適宜最新にしてください
+rand = "0.8"
